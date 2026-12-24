@@ -1,0 +1,14 @@
+{
+  "name": "jpwork-tools",
+  "owner": {
+    "name": "JPwork"
+  },
+  "plugins": [
+    {
+      "name": "keepline-rescue",
+      "source": "./",
+      "description": "Finds copies of files an AI session deleted or overwrote on Windows, and saves them to a separate folder."
+    }
+  ],
+  "description": "Claude Code plugins by JPwork"
+}
