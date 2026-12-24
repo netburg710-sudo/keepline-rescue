@@ -3,7 +3,21 @@
   "displayName": "Keepline Rescue",
   "version": "0.1.0",
   "description": "A careful step-by-step routine for getting back files that were deleted or overwritten on Windows.",
-  "author": { "name": "JPwork", "url": "https://github.com/netburg710-sudo" },
+  "author": {
+    "name": "JPwork",
+    "url": "https://github.com/netburg710-sudo"
+  },
   "homepage": "https://netburg710-sudo.github.io/keepline/recover-files-deleted-by-claude-code.html",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/netburg710-sudo/keepline-rescue",
+  "privacyPolicyUrl": "https://github.com/netburg710-sudo/keepline-rescue/blob/main/directory-edition/PRIVACY.md",
+  "supportUrl": "https://github.com/netburg710-sudo/keepline-rescue/issues",
+  "documentationUrl": "https://github.com/netburg710-sudo/keepline-rescue/tree/main/directory-edition",
+  "keywords": [
+    "windows",
+    "file-recovery",
+    "undo",
+    "git",
+    "deleted-files"
+  ]
 }
